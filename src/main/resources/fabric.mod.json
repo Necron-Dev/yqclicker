@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "${modId}",
+  "version": "${version}",
+  "name": "YQ Clicker",
+  "description": "A fully customizable auto-clicker for Hypixel Skyblock.\nCan be configured differently for specific types or uuids of items.\n/yqclicker",
+  "authors": [
+    "Yqloss"
+  ],
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "net.yqloss.yqclicker.MyMod"
+    ]
+  },
+  "mixins": [
+    "yqclicker.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": "*",
+    "minecraft": "*",
+    "java": "*"
+  }
+}
